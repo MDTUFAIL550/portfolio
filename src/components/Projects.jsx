@@ -35,13 +35,13 @@ const ProjectCard = ({ project, aosDelay }) => (
           {project.badge}
         </span>
       )}
-
-      {/* Screenshot */}
+{/* 
+      Screenshot
       {project.screenshot && (
         <div className="w-full h-48 md:h-56 overflow-hidden rounded-xl mb-6 shadow-[0_4px_20px_rgba(0,0,0,0.5)]">
           <img src={project.screenshot} alt={`${project.title} screenshot`} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
         </div>
-      )}
+      )} */}
 
       {/* Number + Title */}
       <div className="flex items-baseline gap-4 mb-4">
