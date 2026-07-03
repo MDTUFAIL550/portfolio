@@ -56,10 +56,21 @@ const Contact = () => {
     // EmailJS integration
     try {
       const emailjs = await import('@emailjs/browser');
-      await emailjs.sendForm(
+      const templateParams = {
+        from_name: `${firstName} ${lastName}`.trim(),
+        name: `${firstName} ${lastName}`.trim(),
+        first_name: firstName,
+        last_name: lastName,
+        reply_to: email,
+        email: email,
+        user_email: email,
+        message: message
+      };
+
+      await emailjs.send(
         emailjsConfig.serviceId,
         emailjsConfig.templateId,
-        formRef.current,
+        templateParams,
         emailjsConfig.publicKey
       );
       setStatus('success');
