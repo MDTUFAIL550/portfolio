@@ -69,7 +69,8 @@ export const technicalSkills = {
     },
     {
       title: "Database",
-      skills: ["MongoDB"],
+      skills: ["MongoDB","SQL"],
+  
     },
     {
       title: "Tools",
@@ -102,7 +103,6 @@ export const projects = [
       "RESTful APIs",
       "React Router",
     ],
-    screenshot: "/project-spotify.png",
     links: {
       github: null,
       githubProfile: "https://github.com/MDTUFAIL550",
